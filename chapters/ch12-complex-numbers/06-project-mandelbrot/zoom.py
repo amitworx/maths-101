@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 
-def mandelbrot(left, right, bottom, top, width=500, height=500, steps=200):
+def mandelbrot(left, right, bottom, top, width=500, height=500, steps=500):
     """Return a grid with the number of steps before each point escapes."""
     real = np.linspace(left, right, width)
     imag = np.linspace(bottom, top, height).reshape(height, 1)

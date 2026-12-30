@@ -8,5 +8,5 @@ print(f"Multiply by {turn:.4f}")
 
 z = 4 + 0j
 for step in range(1, 9):
-    z *= turn
-    print(f"{step}: ({z.real + 0:.2f}, {z.imag + 0:.2f}), distance {abs(z):.2f}")
+    z *= turn  # the z in :z.2f below turns -0.00 into 0.00
+    print(f"{step}: ({z.real:z.2f}, {z.imag:z.2f}), distance {abs(z):.2f}")

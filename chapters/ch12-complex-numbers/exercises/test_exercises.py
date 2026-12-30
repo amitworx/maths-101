@@ -21,7 +21,7 @@ def test_ex2_turn_45(run_script):
 
 def test_ex3_sum_and_product(run_script):
     assert run_script("ex3_sum_and_product.py").splitlines() == [
-        "[-3 - 4*I, -3 + 4*I]",
+        "Roots: [-3 - 4*I, -3 + 4*I]",
         "Sum: -6  Product: 25",
         "p*q + x**2 + x*(-p - q)",
     ]
