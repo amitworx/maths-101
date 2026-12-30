@@ -1,10 +1,10 @@
 """A function with a jump."""
 
-import sympy as sp
 
-t = sp.symbols("t")
-parking = sp.Piecewise((40, t <= 2), (90, True))
+def parking(hours):
+    """Return the price for parking this long."""
+    return 40 if hours <= 2 else 90
 
-print("from the left: ", sp.limit(parking, t, 2, "-"))
-print("from the right:", sp.limit(parking, t, 2, "+"))
-print("at 2 hours:    ", parking.subs(t, 2))
+
+for h in (0.1, 0.001, 0.00001):
+    print(f"{h} before 2 hours: {parking(2 - h)},  {h} after: {parking(2 + h)}")

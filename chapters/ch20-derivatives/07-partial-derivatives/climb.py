@@ -23,7 +23,7 @@ for start in ([-2.5, 2.5], [2.7, -1.0]):
         path.append(path[-1] + 0.1 * gradient(*path[-1]))
     path = np.array(path)
     plt.plot(path[:, 0], path[:, 1], "o-", color="black", markersize=3)
-    print(f"from {start} to ({path[-1][0]:.2f}, {path[-1][1]:.2f})")
+    print(f"from {start} to ({path[-1][0]:z.2f}, {path[-1][1]:z.2f})")  # z: no -0.00
 
 plt.axis("equal")
 plt.show()

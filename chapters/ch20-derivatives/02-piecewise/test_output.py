@@ -7,7 +7,7 @@ def test_main(run_script):
 
 def test_jump(run_script):
     assert run_script("jump.py").splitlines() == [
-        "from the left:  40",
-        "from the right: 40",
-        "at 2 hours:     40",
+        "0.1 before 2 hours: 40,  0.1 after: 90",
+        "0.001 before 2 hours: 40,  0.001 after: 90",
+        "1e-05 before 2 hours: 40,  1e-05 after: 90",
     ]

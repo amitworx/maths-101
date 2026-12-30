@@ -13,10 +13,10 @@ def test_main(run_script):
 def test_layers(run_script):
     assert run_script("layers.py").splitlines() == [
         "singular values: [363.    4.    3.4   1.1]",
-        "with 1 layers, the largest error is 2.2",
-        "with 2 layers, the largest error is 1.4",
-        "with 3 layers, the largest error is 0.5",
-        "with 4 layers, the largest error is 0.0",
+        "layers: 1, largest error: 2.2",
+        "layers: 2, largest error: 1.4",
+        "layers: 3, largest error: 0.5",
+        "layers: 4, largest error: 0.0",
     ]
 
 

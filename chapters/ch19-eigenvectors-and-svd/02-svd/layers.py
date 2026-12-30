@@ -17,4 +17,4 @@ print("singular values:", s.round(1))
 layers = np.zeros(sales.shape)
 for i in range(len(s)):
     layers = layers + s[i] * np.outer(U[:, i], Vt[i])
-    print(f"with {i + 1} layers, the largest error is {abs(sales - layers).max():.1f}")
+    print(f"layers: {i + 1}, largest error: {abs(sales - layers).max():.1f}")

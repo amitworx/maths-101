@@ -4,10 +4,10 @@
 def test_main(run_script):
     assert run_script("main.py").splitlines() == [
         "[[10  5]",
-        " [20 11]]",
+        " [ 5  5]]",
         "top left by hand: 10",
         "[[ 0  2]",
-        " [15  8]]",
+        " [15  2]]",
     ]
 
 

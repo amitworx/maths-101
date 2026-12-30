@@ -12,6 +12,6 @@ def test_main(run_script):
 
 def test_climb(run_script):
     assert run_script("climb.py").splitlines() == [
-        "from [-2.5, 2.5] to (-0.00, -0.00)",
+        "from [-2.5, 2.5] to (0.00, 0.00)",
         "from [2.7, -1.0] to (0.00, 0.00)",
     ]

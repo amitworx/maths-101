@@ -2,7 +2,7 @@
 
 import numpy as np
 
-A = np.array([[1, 2], [3, 4]])
+A = np.array([[1, 2], [3, 1]])
 B = np.array([[0, 1], [5, 2]])
 
 print(A @ B)

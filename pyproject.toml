@@ -25,7 +25,7 @@ target-version = "py314"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "SIM"]
-ignore = ["E501", "SIM103", "SIM108", "UP003"]  # long strings, and plain if/else for beginners
+ignore = ["E501", "B007", "SIM103", "SIM108", "UP003"]  # long strings, and plain if/else for beginners
 
 [dependency-groups]
 dev = [

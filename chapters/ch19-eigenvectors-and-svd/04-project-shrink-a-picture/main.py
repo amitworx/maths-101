@@ -32,7 +32,7 @@ for place, layers in enumerate([1, 3, 8, 20, 50, 300], start=1):
     plt.subplot(2, 3, place)
     plt.imshow(shrink(picture, layers), cmap="gray", vmin=0, vmax=1)
     plt.title(
-        f"{layers} layers: {kept:.0%} of the numbers" if layers < 300 else "original"
+        f"layers: {layers}, numbers kept: {kept:.0%}" if layers < 300 else "original"
     )
     plt.axis("off")
 plt.show()

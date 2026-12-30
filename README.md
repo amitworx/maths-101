@@ -1,6 +1,6 @@
 # Maths 101: source code
 
-Runnable examples for the book **Maths 101: From Arithmetic to Calculus with Python** by Amit Sharma. The book is being written, and code is added chapter by chapter. See [TOC.md](TOC.md) for the plan.
+Runnable examples for the book **Maths 101: From Arithmetic to Calculus with Python** by Amit Sharma. It covers all 22 chapters. See [TOC.md](TOC.md) for the contents.
 
 ## Quick start
 
