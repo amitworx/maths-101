@@ -7,10 +7,15 @@ another folder, so `from main import greeting` always means the main.py beside
 the test. Readers never need to edit this file.
 """
 
+import io
+import os
 import runpy
 import sys
 
+import matplotlib.pyplot as plt
 import pytest
+
+os.environ["MPLBACKEND"] = "Agg"  # draw pictures without opening windows
 
 
 def pytest_pycollect_makemodule(module_path, parent):
@@ -25,11 +30,14 @@ def pytest_pycollect_makemodule(module_path, parent):
 
 
 @pytest.fixture
-def run_script(request, capsys):
+def run_script(request, capsys, monkeypatch):
     """Run a script that sits beside the test and return what it printed."""
 
-    def run(name: str) -> str:
+    def run(name: str, typed: str = "") -> str:
+        monkeypatch.setattr(sys, "stdin", io.StringIO(typed))
+        monkeypatch.chdir(request.path.parent)
         runpy.run_path(str(request.path.parent / name), run_name="__main__")
+        plt.close("all")
         return capsys.readouterr().out
 
     return run

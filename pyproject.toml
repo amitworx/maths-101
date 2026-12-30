@@ -17,6 +17,7 @@ package = false
 [tool.pytest.ini_options]
 testpaths = ["chapters"]
 addopts = "--import-mode=importlib -q"
+filterwarnings = ["ignore:FigureCanvasAgg is non-interactive"]
 
 [tool.ruff]
 line-length = 88
@@ -24,10 +25,12 @@ target-version = "py314"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "SIM"]
-ignore = ["E501"]
+ignore = ["E501", "SIM108", "UP003"]  # long strings, and plain if/else for beginners
 
 [dependency-groups]
 dev = [
     "pytest>=9.2.0",
+    "pytest-timeout>=2.4.0",
+    "pytest-xdist>=3.9.0",
     "ruff>=0.17.8",
 ]
